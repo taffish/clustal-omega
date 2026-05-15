@@ -1,0 +1,2 @@
+<taf-app:container:ghcr.io/taffish/clustal-omega:1.2.4-r1>
+clustalo ::*ARGV*::
